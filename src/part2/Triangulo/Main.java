@@ -55,5 +55,14 @@ public class Main {
             JOptionPane.showMessageDialog(null, "El area del triangulo Nº "+(i+1)+" es: "+area);
             JOptionPane.showMessageDialog(null, "El perimetro del triangulo Nº "+(i+1)+" es: "+perimetro);
         }
+
+        float areaMayor = triangulos.get(0).calcularArea();
+        if(areaMayor < triangulos.get(1).calcularArea()){
+            areaMayor = triangulos.get(1).calcularArea();
+        }
+        if(areaMayor < triangulos.get(2).calcularArea()) {
+            areaMayor = triangulos.get(2).calcularArea();
+        }
+        JOptionPane.showMessageDialog(null, "El area mayor es: "+areaMayor+" del triangulo Nº "+(triangulos.indexOf(areaMayor)+1));
     }
 }
